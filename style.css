@@ -1,48 +1,67 @@
-.html{
+.html {
     font-size: 20px;
 }
-*{
+
+* {
     margin: 0px;
     padding: 0px;
+    box-sizing: border-box;
 }
-.container{
+
+.card {
+    display: flex;
+    align-items: center;
+   
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    min-height: 100vh;
+  
+  
+}
+
+
+.container {
     width: 300px;
     height: 400px;
-border: 2px solid black;
-background-image: url(./assets/WhatsApp\ Image\ 2026-03-30\ at\ 12.12.58\ PM.jpeg);
-background-size: cover;
-background-position: center;
-overflow: hidden;
-border-radius: 10px;
-box-shadow: 10px 10px 5px gray;
+    border: 2px solid black;
+    background-image: url(./assets/WhatsApp\ Image\ 2026-03-30\ at\ 12.12.58\ PM.jpeg);
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 10px 10px 5px gray;
 
 
 }
-.text{
+
+.text {
     /* background-color: lemonchiffon; */
-padding-top: 30px;
+    padding-top: 30px;
     height: 100%;
     transform: translatex(100%);
-     transition: all 1s ease 0s;  
+    transition: all 1s ease 0s;
     font-size: 1.5rem;
-    backdrop-filter: blur(3px)brightness(100%); 
+    backdrop-filter: blur(3px)brightness(100%);
     /* filter: blur(10px); */
     color: aliceblue;
-     /* display: none;  */
-filter: opacity(0);
-padding: 10px;
+    /* display: none;  */
+    filter: opacity(0);
+    padding: 10px;
 }
-.container:hover>.text{
+
+.container:hover>.text {
     /* background-color: aquamarine; */
     transform: translatex(0px);
     /* transition: all 1s linear 0s; */
-   filter: opacity(1);
+    filter: opacity(1);
     /* display: block; */
 
 
 }
-button{
-    padding:8px 20px;
+
+button {
+    padding: 8px 20px;
     background-color: azure;
     color: black;
     border: none;
@@ -52,27 +71,30 @@ button{
     transition: all 0.2 linear 0s;
 
 }
-button:hover{
+
+button:hover {
     transform: scale(1.2);
 }
-.text2{
-margin-left: 50px;
-margin-top: 20px;
+
+.text2 {
+    margin-left: 50px;
+    margin-top: 20px;
 }
-.text3{
+
+.text3 {
     margin-top: 20px;
     margin-left: 80px;
 }
-.text4{
+
+.text4 {
     margin-top: 20px;
     margin-left: 140px;
 }
 
-.abc{
+.abc {
     font-size: 30px;
     margin-top: 10px;
     margin-left: 80px;
     display: flex;
     justify-content: end;
 }
-        
